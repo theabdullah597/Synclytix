@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="1000" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2F80ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00C2A8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Main S Shape -->
+  <path d="
+    M150 80
+    Q250 40 350 80
+    L350 140
+    Q250 110 150 140
+    L150 200
+    Q250 240 350 200
+    L350 260
+    Q250 300 150 260
+    L150 320
+    Q250 360 350 320
+    " 
+    fill="none" 
+    stroke="url(#grad1)" 
+    stroke-width="24" 
+    stroke-linecap="round" 
+    stroke-linejoin="round"/>
+
+  <!-- Nodes -->
+  <circle cx="150" cy="80" r="16" fill="url(#grad1)" />
+  <circle cx="350" cy="80" r="16" fill="url(#grad1)" />
+  <circle cx="150" cy="320" r="16" fill="url(#grad1)" />
+  <circle cx="350" cy="320" r="16" fill="url(#grad1)" />
+  <circle cx="250" cy="170" r="16" fill="url(#grad1)" />
+  <circle cx="250" cy="230" r="16" fill="url(#grad1)" />
+
+</svg>
